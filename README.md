@@ -3,7 +3,7 @@
 Analysis of Zippto night orders for India AI Open.
 
 - Report: report/Zippto_Night_Owl_Report.pdf
-- Dashboard: DASHBOARD_URL
+- Dashboard: https://d3jog8aug19sup.cloudfront.net
 
 ## Run
 pip install duckdb pandas streamlit
